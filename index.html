@@ -4,359 +4,409 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ZAAD Services - Demo</title>
+<title>ZAAD Services | Demo</title>
+
 <style>
-*{box-sizing:border-box}
-body{
-  margin:0;
-  font-family:Arial,sans-serif;
-  background:#f1f5f9;
-  color:#172033;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-header{
-  background:#087d48;
-  color:white;
-  padding:22px 15px;
-  text-align:center;
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f7f5;
+  color: #18352d;
 }
-header h1{margin:0;font-size:30px}
-header p{margin:8px 0 0}
-.demo{
-  background:#fff3cd;
-  color:#765600;
-  padding:12px;
-  text-align:center;
-  font-weight:bold;
+
+header {
+  background: #008b50;
+  color: white;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
 }
-.container{
-  max-width:950px;
-  margin:25px auto;
-  padding:0 15px;
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
 }
-.balance{
-  background:linear-gradient(120deg,#087d48,#10a36a);
-  color:white;
-  padding:25px;
-  border-radius:15px;
-  text-align:center;
-  box-shadow:0 5px 15px #0002;
+
+.logo span {
+  color: #d9ff8e;
 }
-.balance h2{margin:5px}
-.balance strong{font-size:34px}
-.cards{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-  gap:18px;
-  margin-top:22px;
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-weight: bold;
 }
-.card{
-  background:white;
-  padding:22px;
-  border-radius:14px;
-  box-shadow:0 3px 12px #0001;
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
 }
-.card h2{margin-top:0;color:#087d48}
-label{
-  display:block;
-  margin:13px 0 6px;
-  font-weight:bold;
+
+.notice {
+  background: #fff4cf;
+  color: #745600;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  line-height: 1.6;
 }
-input{
-  width:100%;
-  padding:13px;
-  border:1px solid #ccd4dd;
-  border-radius:8px;
-  font-size:16px;
+
+.welcome {
+  margin-bottom: 25px;
 }
-button{
-  width:100%;
-  padding:13px;
-  margin-top:16px;
-  border:0;
-  border-radius:8px;
-  background:#087d48;
-  color:white;
-  font-size:16px;
-  font-weight:bold;
-  cursor:pointer;
+
+.welcome h1 {
+  font-size: 29px;
+  margin-bottom: 8px;
 }
-button:hover{background:#05643a}
-.receive button{background:#1769aa}
-.history{
-  background:white;
-  margin-top:22px;
-  padding:20px;
-  border-radius:14px;
-  overflow-x:auto;
+
+.welcome p {
+  color: #6b7d75;
 }
-table{
-  width:100%;
-  border-collapse:collapse;
-  min-width:450px;
+
+.balance {
+  background: linear-gradient(120deg, #008b50, #00ad70);
+  color: white;
+  padding: 30px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 25px #008b5030;
 }
-th,td{
-  padding:12px;
-  border-bottom:1px solid #e5e7eb;
-  text-align:left;
+
+.balance p {
+  opacity: .9;
+  margin-bottom: 12px;
 }
-th{background:#edf5f0}
-.sent{color:#c0392b;font-weight:bold}
-.received{color:#087d48;font-weight:bold}
-.message{
-  margin-top:12px;
-  padding:12px;
-  border-radius:8px;
-  display:none;
+
+.balance h2 {
+  font-size: 38px;
 }
-.success{background:#d9f8e5;color:#075b31}
-.error{background:#ffe0e0;color:#a00000}
-.reset{
-  background:#64748b;
-  max-width:220px;
+
+.balance small {
+  display: block;
+  margin-top: 10px;
 }
-footer{
-  text-align:center;
-  padding:22px;
-  color:#64748b;
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px #173c2b0d;
+}
+
+.card h3 {
+  margin-bottom: 18px;
+  color: #008b50;
+  font-size: 21px;
+}
+
+input, select {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0 14px;
+  border: 1px solid #dce7e1;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #fff;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #008b50;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #006d3e;
+}
+
+.history {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  overflow-x: auto;
+}
+
+.history h3 {
+  margin-bottom: 18px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 450px;
+}
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid #edf1ee;
+  text-align: left;
+}
+
+th {
+  background: #eff8f3;
+  color: #008b50;
+}
+
+.success {
+  color: #008b50;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #73847c;
+  margin-top: 25px;
+}
+
+.reset {
+  margin-top: 18px;
+  background: #64746c;
+  max-width: 180px;
+}
+
+@media(max-width: 700px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav a {
+    margin: 7px;
+    display: inline-block;
+  }
+
+  .actions {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome h1 {
+    font-size: 24px;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <h1>ZAAD SERVICES</h1>
-  <p>Ku soo dhawoow adeegga lacagta tijaabada ah</p>
+  <div class="logo">ZAAD <span>SERVICES</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#send">Send Money</a>
+    <a href="#receive">Receive</a>
+    <a href="#history">History</a>
+  </nav>
 </header>
 
-<div class="demo">
-  DEMO ONLY — Lacag dhab ah lama dirayo ama lama helayo.
-</div>
+<main class="container" id="home">
 
-<main class="container">
+  <div class="notice">
+    <strong>DEMO ONLY:</strong>
+    Kani waa mashruuc waxbarasho oo tijaabo ah.
+    Ma aha adeeg rasmi ah oo Telesom ah, mana diri karo
+    ama heli karo lacag dhab ah.
+  </div>
+
+  <section class="welcome">
+    <h1>Ku soo dhawoow ZAAD Services</h1>
+    <p>Maamul lacagtaada tijaabada ah si fudud.</p>
+  </section>
 
   <section class="balance">
-    <p>Hadhaagaaga tijaabada ah</p>
-    <strong id="balance">$125.00</strong>
-    <p>USD</p>
+    <p>Demo Account Balance</p>
+    <h2 id="balance">$125.00</h2>
+    <small>Sample balance — lacag dhab ah ma aha</small>
   </section>
 
-  <section class="cards">
+  <section class="actions">
 
-    <div class="card">
-      <h2>Dir Lacag</h2>
-      <form id="sendForm">
-        <label for="sendPhone">Lambarka qofka</label>
-        <input id="sendPhone" type="tel"
-          placeholder="Tusaale: 0630000000" required>
+    <div class="card" id="send">
+      <h3>↑ Send Money</h3>
 
-        <label for="sendAmount">Lacagta ($)</label>
-        <input id="sendAmount" type="number"
-          min="0.01" step="0.01"
-          placeholder="Geli lacagta" required>
+      <label>Telefoonka qaataha</label>
+      <input id="sendPhone" type="tel"
+      placeholder="Tusaale: 063xxxxxxx">
 
-        <button type="submit">Dir Lacag (Demo)</button>
-      </form>
-      <div id="sendMessage" class="message"></div>
+      <label>Dooro lacagta</label>
+      <select id="sendCurrency">
+        <option value="USD">USD ($)</option>
+      </select>
+
+      <label>Qadarka lacagta</label>
+      <input id="sendAmount" type="number"
+      min="0.01" step="0.01" placeholder="Geli lacagta">
+
+      <button onclick="sendMoney()">Send Demo Money</button>
     </div>
 
-    <div class="card receive">
-      <h2>Hel Lacag</h2>
-      <form id="receiveForm">
-        <label for="receivePhone">Lambarka soo diraha</label>
-        <input id="receivePhone" type="tel"
-          placeholder="Tusaale: 0630000000" required>
+    <div class="card" id="receive">
+      <h3>↓ Receive Money</h3>
 
-        <label for="receiveAmount">Lacagta ($)</label>
-        <input id="receiveAmount" type="number"
-          min="0.01" step="0.01"
-          placeholder="Geli lacagta" required>
+      <label>Telefoonka soo diraha</label>
+      <input id="receivePhone" type="tel"
+      placeholder="Tusaale: 063xxxxxxx">
 
-        <button type="submit">Hel Lacag (Demo)</button>
-      </form>
-      <div id="receiveMessage" class="message"></div>
+      <label>Dooro lacagta</label>
+      <select>
+        <option>USD ($)</option>
+      </select>
+
+      <label>Qadarka lacagta</label>
+      <input id="receiveAmount" type="number"
+      min="0.01" step="0.01" placeholder="Geli lacagta">
+
+      <button onclick="receiveMoney()">Receive Demo Money</button>
     </div>
 
   </section>
 
-  <section class="history">
-    <h2>Taariikhda Macaamillada</h2>
+  <section class="history" id="history">
+    <h3>Transaction History</h3>
+
     <table>
       <thead>
         <tr>
-          <th>No.</th>
-          <th>Nooca</th>
-          <th>Lambarka</th>
-          <th>Lacagta</th>
-          <th>Taariikhda</th>
+          <th>Type</th>
+          <th>Phone</th>
+          <th>Amount</th>
+          <th>Status</th>
         </tr>
       </thead>
+
       <tbody id="transactions">
         <tr>
-          <td colspan="5">Weli macaamil ma jiro.</td>
+          <td>Opening Balance</td>
+          <td>Demo Account</td>
+          <td>$125.00</td>
+          <td class="success">Ready</td>
         </tr>
       </tbody>
     </table>
-    <button class="reset" id="resetButton">
-      Dib u bilow Demo
+
+    <button class="reset" onclick="resetDemo()">
+      Reset Demo
     </button>
   </section>
 
 </main>
 
 <footer>
-  <p>ZAAD SERVICES — Mashruuc waxbarasho</p>
-  <p>© 2026 ZAAD Services Demo</p>
+  <p>© 2026 ZAAD Services — Educational Demo Project</p>
+  <p>Not affiliated with Telesom or official ZAAD services.</p>
 </footer>
 
 <script>
 let balance = 125;
-let transactions = [];
 
-const balanceDisplay = document.getElementById("balance");
-const transactionList = document.getElementById("transactions");
-
-function updateBalance(){
-  balanceDisplay.textContent =
+function updateBalance() {
+  document.getElementById("balance").textContent =
     "$" + balance.toFixed(2);
 }
 
-function showMessage(id, message, type){
-  const box = document.getElementById(id);
-  box.textContent = message;
-  box.className = "message " + type;
-  box.style.display = "block";
-}
+function addTransaction(type, phone, amount) {
+  const table = document.getElementById("transactions");
+  const row = table.insertRow(0);
 
-function addTransaction(type, phone, amount){
-  transactions.unshift({
-    type:type,
-    phone:phone,
-    amount:amount,
-    date:new Date().toLocaleString()
-  });
+  const values = [
+    type,
+    phone,
+    "$" + amount.toFixed(2),
+    "Demo Success"
+  ];
 
-  displayTransactions();
-}
+  values.forEach((value, index) => {
+    const cell = row.insertCell(index);
+    cell.textContent = value;
 
-function displayTransactions(){
-  transactionList.innerHTML = "";
-
-  if(transactions.length === 0){
-    transactionList.innerHTML =
-      '<tr><td colspan="5">Weli macaamil ma jiro.</td></tr>';
-    return;
-  }
-
-  transactions.forEach((item,index)=>{
-    const row = document.createElement("tr");
-
-    const values = [
-      index + 1,
-      item.type,
-      item.phone,
-      (item.type === "Diray" ? "-" : "+") +
-        "$" + item.amount.toFixed(2),
-      item.date
-    ];
-
-    values.forEach((value,i)=>{
-      const cell = document.createElement("td");
-      cell.textContent = value;
-
-      if(i === 3){
-        cell.className =
-          item.type === "Diray" ? "sent" : "received";
-      }
-
-      row.appendChild(cell);
-    });
-
-    transactionList.appendChild(row);
+    if (index === 3) {
+      cell.className = "success";
+    }
   });
 }
 
-document.getElementById("sendForm")
-.addEventListener("submit",function(event){
-  event.preventDefault();
+function sendMoney() {
+  const phone = document.getElementById("sendPhone").value.trim();
+  const amount = Number(document.getElementById("sendAmount").value);
 
-  const phone =
-    document.getElementById("sendPhone").value.trim();
-
-  const amount =
-    Number(document.getElementById("sendAmount").value);
-
-  if(!phone || phone.length < 5){
-    showMessage("sendMessage",
-      "Fadlan geli lambar sax ah.","error");
+  if (!phone || !amount || amount <= 0) {
+    alert("Fadlan geli telefoon iyo lacag sax ah.");
     return;
   }
 
-  if(!Number.isFinite(amount) || amount <= 0){
-    showMessage("sendMessage",
-      "Geli lacag sax ah.","error");
-    return;
-  }
-
-  if(amount > balance){
-    showMessage("sendMessage",
-      "Hadhaagaagu kuma filna.","error");
+  if (amount > balance) {
+    alert("Haraaga demo-ga kuma filna.");
     return;
   }
 
   balance -= amount;
   updateBalance();
-  addTransaction("Diray",phone,amount);
+  addTransaction("Send", phone, amount);
 
-  showMessage("sendMessage",
-    "Lacagta demo-ga si guul leh ayaa loo diray!",
-    "success");
+  document.getElementById("sendPhone").value = "";
+  document.getElementById("sendAmount").value = "";
 
-  this.reset();
-});
+  alert("Demo transaction waa guulaystay!");
+}
 
-document.getElementById("receiveForm")
-.addEventListener("submit",function(event){
-  event.preventDefault();
+function receiveMoney() {
+  const phone = document.getElementById("receivePhone").value.trim();
+  const amount = Number(document.getElementById("receiveAmount").value);
 
-  const phone =
-    document.getElementById("receivePhone").value.trim();
-
-  const amount =
-    Number(document.getElementById("receiveAmount").value);
-
-  if(!phone || phone.length < 5){
-    showMessage("receiveMessage",
-      "Fadlan geli lambar sax ah.","error");
-    return;
-  }
-
-  if(!Number.isFinite(amount) || amount <= 0){
-    showMessage("receiveMessage",
-      "Geli lacag sax ah.","error");
+  if (!phone || !amount || amount <= 0) {
+    alert("Fadlan geli telefoon iyo lacag sax ah.");
     return;
   }
 
   balance += amount;
   updateBalance();
-  addTransaction("Helay",phone,amount);
+  addTransaction("Receive", phone, amount);
 
-  showMessage("receiveMessage",
-    "Lacagta demo-ga waa laguugu daray!",
-    "success");
+  document.getElementById("receivePhone").value = "";
+  document.getElementById("receiveAmount").value = "";
 
-  this.reset();
-});
+  alert("Demo lacag waa lagu daray!");
+}
 
-document.getElementById("resetButton")
-.addEventListener("click",function(){
-  balance = 125;
-  transactions = [];
-  updateBalance();
-  displayTransactions();
+function resetDemo() {
+  if (confirm("Ma rabtaa inaad dib u bilowdo demo-ga?")) {
+    balance = 125;
+    updateBalance();
 
-  document.getElementById("sendMessage").style.display = "none";
-  document.getElementById("receiveMessage").style.display = "none";
-});
+    document.getElementById("transactions").innerHTML = `
+      <tr>
+        <td>Opening Balance</td>
+        <td>Demo Account</td>
+        <td>$125.00</td>
+        <td class="success">Ready</td>
+      </tr>
+    `;
+  }
+}
 </script>
 
 </body>
