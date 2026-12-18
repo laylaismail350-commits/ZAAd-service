@@ -7,361 +7,511 @@
 <title>ZAAD SERVICES</title>
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{
- font-family:Arial,sans-serif;
- background:#f1f5f9;color:#172554;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-header{
- background:#063b35;color:white;padding:22px 6%;
- display:flex;justify-content:space-between;align-items:center;
- flex-wrap:wrap;gap:12px;
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f6f3;
+  color: #18352b;
 }
-.logo{font-size:27px;font-weight:bold}
-.logo span{color:#42e6a4}
-header small{color:#c8f5e4}
-.container{max-width:1100px;margin:28px auto;padding:0 16px}
-.notice{
- background:#fff7df;color:#805500;padding:12px;
- border-radius:10px;margin-bottom:18px;font-size:13px;
+
+.app {
+  max-width: 430px;
+  min-height: 100vh;
+  margin: auto;
+  background: #fff;
+  padding-bottom: 85px;
+  box-shadow: 0 0 25px #0001;
 }
-.welcome{margin-bottom:20px}
-.welcome h2{font-size:25px;margin-bottom:7px}
-.balance{
- background:linear-gradient(120deg,#064e3b,#087e63);
- color:white;padding:27px;border-radius:18px;
- box-shadow:0 8px 25px #064e3b25;
+
+header {
+  background: #008c50;
+  color: white;
+  padding: 25px 20px 35px;
+  border-radius: 0 0 25px 25px;
 }
-.balance p{color:#c9f7e6}
-.balance h1{font-size:36px;margin:13px 0}
-.balance small{color:#d1fae5}
-.grid{
- display:grid;grid-template-columns:repeat(4,1fr);
- gap:14px;margin:22px 0;
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
-.action{
- background:white;border:0;border-radius:14px;
- padding:20px 8px;cursor:pointer;
- color:#123c35;font-weight:bold;
- box-shadow:0 3px 12px #0000000b;
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
 }
-.action:hover{background:#e1f7ee}
-.action .symbol{font-size:27px;display:block;margin-bottom:10px}
-.panel{
- background:white;padding:23px;border-radius:16px;
- margin-bottom:20px;box-shadow:0 3px 14px #00000008;
+
+.demo {
+  background: #ffffff30;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
 }
-.panel h3{margin-bottom:18px}
-label{display:block;font-size:14px;margin:13px 0 7px}
-input,select{
- width:100%;padding:13px;border:1px solid #d5e1df;
- border-radius:9px;font-size:15px;outline:none;
+
+.welcome {
+  margin-top: 30px;
 }
-input:focus,select:focus{border-color:#07966e}
-.primary{
- width:100%;border:0;border-radius:9px;padding:14px;
- background:#087e63;color:white;font-size:16px;
- font-weight:bold;cursor:pointer;margin-top:17px;
+
+.welcome p {
+  font-size: 14px;
+  opacity: .9;
 }
-.primary:hover{background:#065d49}
-.secondary{
- background:#e8f6f0;color:#087e63;border:0;
- padding:10px 15px;border-radius:8px;cursor:pointer;
+
+.welcome h2 {
+  margin-top: 8px;
+  font-size: 23px;
 }
-.row{
- display:flex;justify-content:space-between;
- align-items:center;gap:12px;
+
+.balance {
+  background: white;
+  color: #18352b;
+  margin: -18px 16px 20px;
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px #00000012;
+  position: relative;
 }
-.transaction{
- display:flex;justify-content:space-between;
- align-items:center;padding:14px 0;
- border-bottom:1px solid #edf0f0;gap:10px;
+
+.balance small {
+  color: #718078;
 }
-.transaction:last-child{border:0}
-.income{color:#07834e;font-weight:bold}
-.expense{color:#dc4242;font-weight:bold}
-.muted{color:#64748b;font-size:13px;margin-top:5px}
-.hidden{display:none}
-footer{text-align:center;color:#64748b;padding:25px;font-size:13px}
-@media(max-width:650px){
- .grid{grid-template-columns:repeat(2,1fr)}
- header{padding:18px}
- .balance h1{font-size:29px}
- .panel{padding:17px}
+
+.amount {
+  font-size: 34px;
+  font-weight: bold;
+  margin: 12px 0;
+  color: #008c50;
+}
+
+.account {
+  font-size: 12px;
+  color: #777;
+}
+
+h3 {
+  font-size: 17px;
+  margin: 23px 18px 15px;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  padding: 0 13px;
+}
+
+.action {
+  text-align: center;
+  background: #f2f8f4;
+  padding: 15px 4px;
+  border-radius: 14px;
+  cursor: pointer;
+  border: none;
+  color: #18352b;
+}
+
+.action:hover {
+  background: #dff4e7;
+}
+
+.action span {
+  display: block;
+  font-size: 24px;
+  margin-bottom: 9px;
+}
+
+.action b {
+  font-size: 11px;
+}
+
+.section {
+  padding: 0 17px;
+}
+
+.panel {
+  background: #f7faf8;
+  border: 1px solid #edf2ee;
+  border-radius: 15px;
+  padding: 16px;
+  margin-bottom: 13px;
+}
+
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 13px 0;
+  border-bottom: 1px solid #e8eee9;
+  font-size: 13px;
+}
+
+.transaction:last-child {
+  border: none;
+}
+
+.transaction small {
+  color: #849087;
+  display: block;
+  margin-top: 5px;
+}
+
+.plus {
+  color: #008c50;
+  font-weight: bold;
+}
+
+.minus {
+  color: #d34c4c;
+  font-weight: bold;
+}
+
+.form {
+  display: none;
+  margin: 15px 17px;
+  padding: 20px;
+  background: #f5faf6;
+  border-radius: 16px;
+}
+
+.form h3 {
+  margin: 0 0 15px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 8px 0;
+  border: 1px solid #d9e5dc;
+  border-radius: 10px;
+  font-size: 14px;
+  outline-color: #008c50;
+}
+
+.submit {
+  width: 100%;
+  padding: 14px;
+  background: #008c50;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.cancel {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #e7eee9;
+  border-radius: 10px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+.profile {
+  margin: 18px;
+  background: #f5faf6;
+  padding: 20px;
+  border-radius: 15px;
+  line-height: 2.2;
+  font-size: 14px;
+}
+
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 430px;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 13px 5px;
+  box-shadow: 0 -3px 15px #00000010;
+}
+
+nav button {
+  border: none;
+  background: none;
+  color: #64756b;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+nav span {
+  display: block;
+  font-size: 21px;
+  margin-bottom: 4px;
+}
+
+.notice {
+  background: #fff7df;
+  color: #795d13;
+  padding: 12px;
+  margin: 15px 17px;
+  border-radius: 10px;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+footer {
+  text-align: center;
+  color: #999;
+  font-size: 11px;
+  padding: 20px;
 }
 </style>
 </head>
 
 <body>
 
+<div class="app">
+
 <header>
- <div class="logo">ZAAD <span>SERVICES</span></div>
- <small>Digital Wallet Demo</small>
+  <div class="top">
+    <div class="logo">ZAAD SERVICES</div>
+    <div class="demo">DEMO APP</div>
+  </div>
+
+  <div class="welcome">
+    <p>Ku soo dhowow</p>
+    <h2>ZAAD Digital Wallet 👋</h2>
+  </div>
 </header>
 
-<main class="container">
+<div class="balance">
+  <small>Hadhaaga akoonkaaga</small>
+  <div class="amount" id="balance">$30.00</div>
+  <div class="account">Account: DEMO-001</div>
+</div>
 
 <div class="notice">
- ⚠️ DEMO: Adeeggan waa tijaabo waxbarasho.
- Lacag dhab ah laguma diri karo, lagamana heli karo.
+  ⚠️ DEMO: Kani waa mashruuc waxbarasho.
+  Lacag dhab ah lama diri karo, lamana heli karo.
 </div>
 
-<div class="welcome">
- <h2>Ku soo dhowow ZAAD SERVICES</h2>
- <p class="muted">Maamul lacagtaada tijaabada ah hal meel.</p>
+<h3>Adeegyada</h3>
+
+<div class="actions">
+  <button class="action" onclick="showForm('deposit')">
+    <span>➕</span><b>Dhigasho</b>
+  </button>
+
+  <button class="action" onclick="showForm('withdraw')">
+    <span>💸</span><b>Bixid</b>
+  </button>
+
+  <button class="action" onclick="showForm('send')">
+    <span>📤</span><b>Dirid</b>
+  </button>
+
+  <button class="action" onclick="showForm('receive')">
+    <span>📥</span><b>Helid</b>
+  </button>
 </div>
 
-<section class="balance">
- <p>Hadhaaga akoonkaaga</p>
- <h1 id="balance">$0.00</h1>
- <small>Account: DEMO-001</small>
-</section>
+<div class="form" id="form">
+  <h3 id="formTitle">Adeegga</h3>
+  <form onsubmit="processTransaction(event)">
+    <input id="person" placeholder="Magaca qofka" style="display:none">
+    <input id="accountNumber" placeholder="Account DEMO-002" style="display:none">
+    <input id="money" type="number" min="1" step="0.01"
+      placeholder="Qadarka lacagta ($)" required>
 
-<section class="grid">
- <button class="action" onclick="showPage('deposit')">
-  <span class="symbol">➕</span>Lacag dhigasho
- </button>
- <button class="action" onclick="showPage('withdraw')">
-  <span class="symbol">💸</span>Lacag bixid
- </button>
- <button class="action" onclick="showPage('send')">
-  <span class="symbol">📤</span>Lacag dirid
- </button>
- <button class="action" onclick="showPage('receive')">
-  <span class="symbol">📥</span>Lacag helid
- </button>
-</section>
+    <button class="submit" id="submitButton">Xaqiiji</button>
+    <button type="button" class="cancel" onclick="hideForm()">Jooji</button>
+  </form>
+</div>
 
-<section id="home" class="panel">
- <div class="row">
-  <h3>Dhaqdhaqaaqyadii ugu dambeeyay</h3>
-  <button class="secondary" onclick="showPage('history')">Dhammaan</button>
- </div>
- <div id="recent"></div>
-</section>
+<h3>Dhaqdhaqaaqyadii ugu dambeeyay</h3>
 
-<section id="deposit" class="panel hidden">
- <h3>➕ Lacag dhigasho</h3>
- <p class="muted">Ku dar lacag demo ah akoonkaaga.</p>
- <label>Qadarka lacagta ($)</label>
- <input id="depositAmount" type="number" min="0.01" step="0.01" placeholder="Tusaale: 50">
- <button class="primary" onclick="deposit()">Ku dar lacagta</button>
-</section>
+<div class="section">
+  <div class="panel" id="history">
+    <div class="transaction">
+      <div>🎁 Lacag bilow ah<small>Demo Wallet</small></div>
+      <div class="plus">+$30.00</div>
+    </div>
+  </div>
+</div>
 
-<section id="withdraw" class="panel hidden">
- <h3>💸 Lacag bixid</h3>
- <label>Qadarka lacagta ($)</label>
- <input id="withdrawAmount" type="number" min="0.01" step="0.01" placeholder="Tusaale: 20">
- <button class="primary" onclick="withdraw()">Lacagta kala bax</button>
-</section>
+<h3>Akoonkayga</h3>
 
-<section id="send" class="panel hidden">
- <h3>📤 Lacag dirid</h3>
- <label>Magaca qofka</label>
- <input id="receiverName" placeholder="Magaca qofka">
- <label>Lambarka akoonka demo</label>
- <input id="receiverAccount" placeholder="Tusaale: DEMO-002">
- <label>Qadarka lacagta ($)</label>
- <input id="sendAmount" type="number" min="0.01" step="0.01" placeholder="Tusaale: 10">
- <button class="primary" onclick="sendMoney()">Dir lacagta demo</button>
-</section>
+<div class="profile">
+  👤 Magaca: ZAAD Demo User<br>
+  🏦 Account: DEMO-001<br>
+  🌐 Nooca: Educational Demo<br>
+  🟢 Status: Active Demo
+</div>
 
-<section id="receive" class="panel hidden">
- <h3>📥 Lacag helid</h3>
- <p class="muted">Tijaabi lacag demo ah oo laguu soo diray.</p>
- <label>Magaca qofka kuu soo diray</label>
- <input id="senderName" placeholder="Magaca qofka">
- <label>Qadarka lacagta ($)</label>
- <input id="receiveAmount" type="number" min="0.01" step="0.01" placeholder="Tusaale: 25">
- <button class="primary" onclick="receiveMoney()">Ku shub akoonka</button>
-</section>
-
-<section id="history" class="panel hidden">
- <div class="row">
-  <h3>📋 Taariikhda dhaqdhaqaaqa</h3>
-  <button class="secondary" onclick="showPage('home')">Dib u noqo</button>
- </div>
- <div id="allTransactions"></div>
-</section>
-
-<section id="profile" class="panel hidden">
- <h3>👤 Akoonkayga</h3>
- <p>Magaca: ZAAD Demo User</p>
- <p class="muted">Account number: DEMO-001</p>
- <p class="muted">Nooca: Tijaabo waxbarasho</p>
- <button class="primary" onclick="resetDemo()">Dib u bilow demo-ga</button>
-</section>
-
-<section class="panel">
- <div class="row">
-  <h3>👤 Akoonka</h3>
-  <button class="secondary" onclick="showPage('profile')">Faahfaahin</button>
- </div>
- <p class="muted">ZAAD SERVICES – Demo Wallet</p>
-</section>
-
-</main>
+<div class="section">
+  <button class="submit" onclick="resetDemo()">
+    Dib u bilow Demo-ga
+  </button>
+</div>
 
 <footer>
- © 2026 ZAAD SERVICES | Educational Demo
+  ZAAD SERVICES – Demo Wallet<br>
+  © 2026 ZAAD SERVICES
 </footer>
 
+<nav>
+  <button onclick="window.scrollTo(0,0)">
+    <span>🏠</span>Home
+  </button>
+  <button onclick="showForm('send')">
+    <span>📤</span>Dirid
+  </button>
+  <button onclick="showForm('receive')">
+    <span>📥</span>Helid
+  </button>
+  <button onclick="document.querySelector('.profile').scrollIntoView()">
+    <span>👤</span>Akoon
+  </button>
+</nav>
+
+</div>
+
 <script>
-let balance = Number(localStorage.getItem("zaadBalance")) || 0;
-let transactions = JSON.parse(
- localStorage.getItem("zaadTransactions") || "[]"
-);
+let balance = 30;
+let currentAction = "";
 
-function save(){
- localStorage.setItem("zaadBalance",balance);
- localStorage.setItem("zaadTransactions",
-  JSON.stringify(transactions));
- update();
+function updateBalance() {
+  document.getElementById("balance").textContent =
+    "$" + balance.toFixed(2);
 }
 
-function money(n){
- return "$" + Number(n).toFixed(2);
+function showForm(action) {
+  currentAction = action;
+
+  const form = document.getElementById("form");
+  const title = document.getElementById("formTitle");
+  const person = document.getElementById("person");
+  const account = document.getElementById("accountNumber");
+  const button = document.getElementById("submitButton");
+
+  form.style.display = "block";
+  person.style.display = "none";
+  account.style.display = "none";
+
+  const names = {
+    deposit: "➕ Lacag dhigasho",
+    withdraw: "💸 Lacag bixid",
+    send: "📤 Lacag dirid",
+    receive: "📥 Lacag helid"
+  };
+
+  title.textContent = names[action];
+
+  if (action === "send" || action === "receive") {
+    person.style.display = "block";
+  }
+
+  if (action === "send") {
+    account.style.display = "block";
+  }
+
+  button.textContent = "Xaqiiji Demo-ga";
+
+  form.scrollIntoView({behavior:"smooth"});
 }
 
-function update(){
- document.getElementById("balance").textContent=money(balance);
-
- const recent=transactions.slice(0,5);
- document.getElementById("recent").innerHTML =
- recent.length ? recent.map(item=>transactionHTML(item)).join("")
- : '<p class="muted">Weli wax dhaqdhaqaaq ah ma jiro.</p>';
-
- document.getElementById("allTransactions").innerHTML =
- transactions.length
- ? transactions.map(item=>transactionHTML(item)).join("")
- : '<p class="muted">Taariikh ma jirto.</p>';
+function hideForm() {
+  document.getElementById("form").style.display = "none";
 }
 
-function transactionHTML(item){
- return `
- <div class="transaction">
-  <div>
-   <strong>${escapeHTML(item.type)}</strong>
-   <p class="muted">${escapeHTML(item.detail)}</p>
-   <p class="muted">${escapeHTML(item.date)}</p>
-  </div>
-  <span class="${item.direction==='in'?'income':'expense'}">
-   ${item.direction==='in'?'+':'-'}${money(item.amount)}
-  </span>
- </div>`;
+function processTransaction(event) {
+  event.preventDefault();
+
+  const amount = Number(document.getElementById("money").value);
+  const name = document.getElementById("person").value || "Akoonkayga";
+  const account = document.getElementById("accountNumber").value;
+
+  if (!Number.isFinite(amount) || amount <= 0) {
+    alert("Geli lacag sax ah.");
+    return;
+  }
+
+  if (currentAction === "send" && !account.startsWith("DEMO-")) {
+    alert("Isticmaal account demo ah oo ka bilaabma DEMO-.");
+    return;
+  }
+
+  if (currentAction === "send" && account === "DEMO-001") {
+    alert("Ma diri kartid lacag demo ah akoonkaaga.");
+    return;
+  }
+
+  if (currentAction === "deposit" || currentAction === "receive") {
+    balance += amount;
+  } else {
+    if (amount > balance) {
+      alert("Hadhaaga demo-ga kuma filna.");
+      return;
+    }
+    balance -= amount;
+  }
+
+  const labels = {
+    deposit: "Lacag dhigasho",
+    withdraw: "Lacag bixid",
+    send: "Lacag loo diray " + name,
+    receive: "Lacag laga helay " + name
+  };
+
+  const incoming =
+    currentAction === "deposit" || currentAction === "receive";
+
+  const transaction = document.createElement("div");
+  transaction.className = "transaction";
+
+  const description = document.createElement("div");
+  const title = document.createElement("strong");
+  title.textContent = labels[currentAction];
+
+  const date = document.createElement("small");
+  date.textContent = new Date().toLocaleString();
+
+  description.append(title, date);
+
+  const value = document.createElement("div");
+  value.className = incoming ? "plus" : "minus";
+  value.textContent =
+    (incoming ? "+" : "-") + "$" + amount.toFixed(2);
+
+  transaction.append(description, value);
+
+  document.getElementById("history").prepend(transaction);
+
+  updateBalance();
+  document.querySelector("#form form").reset();
+  hideForm();
+
+  alert("Guul! Dhaqdhaqaaqa demo-ga waa la dhammeeyay.");
 }
 
-function escapeHTML(value){
- return String(value).replace(/[&<>"']/g, c=>({
- '&':'&amp;','<':'&lt;','>':'&gt;',
- '"':'&quot;',"'":'&#39;'
- }[c]));
-}
+function resetDemo() {
+  if (!confirm("Ma rabtaa inaad dib u bilowdo demo-ga?")) return;
 
-function addTransaction(type,detail,amount,direction){
- transactions.unshift({
-  type,detail,amount:Number(amount),direction,
-  date:new Date().toLocaleString()
- });
-}
+  balance = 30;
+  updateBalance();
 
-function validAmount(value){
- const n=Number(value);
- if(!Number.isFinite(n)||n<=0){
-  alert("Fadlan geli lacag sax ah.");
-  return null;
- }
- return n;
-}
+  document.getElementById("history").innerHTML = `
+    <div class="transaction">
+      <div>🎁 Lacag bilow ah<small>Demo Wallet</small></div>
+      <div class="plus">+$30.00</div>
+    </div>`;
 
-function deposit(){
- const amount=validAmount(document.getElementById("depositAmount").value);
- if(amount===null)return;
- balance+=amount;
- addTransaction("Lacag dhigasho","Demo deposit",amount,"in");
- save();
- document.getElementById("depositAmount").value="";
- alert("Lacagtii demo-ga waa lagu daray!");
- showPage("home");
+  hideForm();
 }
-
-function withdraw(){
- const amount=validAmount(document.getElementById("withdrawAmount").value);
- if(amount===null)return;
- if(amount>balance){
-  alert("Hadhaagaagu kuma filna!");
-  return;
- }
- balance-=amount;
- addTransaction("Lacag bixid","Demo withdrawal",amount,"out");
- save();
- document.getElementById("withdrawAmount").value="";
- alert("Lacagtii demo-ga waa lagaa jaray.");
- showPage("home");
-}
-
-function sendMoney(){
- const name=document.getElementById("receiverName").value.trim();
- const account=document.getElementById("receiverAccount").value.trim();
- const amount=validAmount(document.getElementById("sendAmount").value);
- if(amount===null)return;
- if(!name||!account){
-  alert("Buuxi magaca iyo lambarka akoonka.");
-  return;
- }
- if(account==="DEMO-001"){
-  alert("Ma diri kartid lacag akoonkaaga laftiisa.");
-  return;
- }
- if(amount>balance){
-  alert("Hadhaagaagu kuma filna!");
-  return;
- }
- if(!confirm("Ma hubtaa inaad lacagta demo u dirayso "+name+"?"))return;
- balance-=amount;
- addTransaction("Lacag dirid","Loo diray "+name+" ("+account+")",amount,"out");
- save();
- document.getElementById("receiverName").value="";
- document.getElementById("receiverAccount").value="";
- document.getElementById("sendAmount").value="";
- alert("Dirista demo-ga waa la diiwaangeliyey. Ma aha lacag dhab ah.");
- showPage("home");
-}
-
-function receiveMoney(){
- const name=document.getElementById("senderName").value.trim();
- const amount=validAmount(document.getElementById("receiveAmount").value);
- if(amount===null)return;
- if(!name){
-  alert("Geli magaca qofka lacagta soo diray.");
-  return;
- }
- balance+=amount;
- addTransaction("Lacag helid","Laga helay "+name,amount,"in");
- save();
- document.getElementById("senderName").value="";
- document.getElementById("receiveAmount").value="";
- alert("Lacagta demo-ga waa lagu daray.");
- showPage("home");
-}
-
-function showPage(page){
- const pages=["home","deposit","withdraw","send","receive","history","profile"];
- pages.forEach(id=>{
-  document.getElementById(id).classList.toggle("hidden",id!==page);
- });
-}
-
-function resetDemo(){
- if(!confirm("Ma rabtaa inaad tirtirto dhammaan xogta demo-ga?"))return;
- balance=0;
- transactions=[];
- save();
- showPage("home");
- alert("Demo-ga dib ayaa loo bilaabay.");
-}
-
-update();
 </script>
 
 </body>
