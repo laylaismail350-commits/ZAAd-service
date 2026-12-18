@@ -4,584 +4,359 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ZAAD Services - Baro adeegyada ZAAD iyo tilmaamaha rasmiga ah ee Telesom.">
-<title>ZAAD Services | Adeegyo Fudud</title>
-
+<title>ZAAD Services - Demo</title>
 <style>
-:root {
-  --green: #008c45;
-  --dark: #075b35;
-  --light: #e9f8ef;
-  --gold: #ffc928;
-  --white: #ffffff;
-  --text: #18352a;
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f1f5f9;
+  color:#172033;
 }
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+header{
+  background:#087d48;
+  color:white;
+  padding:22px 15px;
+  text-align:center;
 }
-
-body {
-  font-family: Arial, sans-serif;
-  background: #f5faf6;
-  color: var(--text);
-  line-height: 1.7;
+header h1{margin:0;font-size:30px}
+header p{margin:8px 0 0}
+.demo{
+  background:#fff3cd;
+  color:#765600;
+  padding:12px;
+  text-align:center;
+  font-weight:bold;
 }
-
-header {
-  background: var(--white);
-  padding: 15px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  box-shadow: 0 2px 12px #00000010;
-  position: sticky;
-  top: 0;
-  z-index: 10;
+.container{
+  max-width:950px;
+  margin:25px auto;
+  padding:0 15px;
 }
-
-.logo {
-  font-size: 25px;
-  font-weight: 900;
-  color: var(--green);
+.balance{
+  background:linear-gradient(120deg,#087d48,#10a36a);
+  color:white;
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 5px 15px #0002;
 }
-
-.logo span {
-  color: var(--gold);
+.balance h2{margin:5px}
+.balance strong{font-size:34px}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:18px;
+  margin-top:22px;
 }
-
-nav {
-  display: flex;
-  gap: 22px;
-  flex-wrap: wrap;
+.card{
+  background:white;
+  padding:22px;
+  border-radius:14px;
+  box-shadow:0 3px 12px #0001;
 }
-
-nav a {
-  text-decoration: none;
-  color: var(--text);
-  font-weight: bold;
+.card h2{margin-top:0;color:#087d48}
+label{
+  display:block;
+  margin:13px 0 6px;
+  font-weight:bold;
 }
-
-nav a:hover {
-  color: var(--green);
+input{
+  width:100%;
+  padding:13px;
+  border:1px solid #ccd4dd;
+  border-radius:8px;
+  font-size:16px;
 }
-
-.hero {
-  background: linear-gradient(135deg, #006b39, #00a65a);
-  color: white;
-  padding: 85px 8%;
-  text-align: center;
+button{
+  width:100%;
+  padding:13px;
+  margin-top:16px;
+  border:0;
+  border-radius:8px;
+  background:#087d48;
+  color:white;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
 }
-
-.hero .tag {
-  color: var(--gold);
-  font-weight: bold;
-  letter-spacing: 3px;
+button:hover{background:#05643a}
+.receive button{background:#1769aa}
+.history{
+  background:white;
+  margin-top:22px;
+  padding:20px;
+  border-radius:14px;
+  overflow-x:auto;
 }
-
-.hero h1 {
-  font-size: clamp(32px, 6vw, 55px);
-  line-height: 1.2;
-  margin: 18px 0;
+table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:450px;
 }
-
-.hero p {
-  max-width: 650px;
-  margin: 15px auto 25px;
-  font-size: 17px;
+th,td{
+  padding:12px;
+  border-bottom:1px solid #e5e7eb;
+  text-align:left;
 }
-
-.btn {
-  display: inline-block;
-  padding: 13px 25px;
-  border-radius: 9px;
-  background: var(--gold);
-  color: #173c29;
-  text-decoration: none;
-  font-weight: bold;
-  border: none;
-  cursor: pointer;
+th{background:#edf5f0}
+.sent{color:#c0392b;font-weight:bold}
+.received{color:#087d48;font-weight:bold}
+.message{
+  margin-top:12px;
+  padding:12px;
+  border-radius:8px;
+  display:none;
 }
-
-.btn:hover {
-  transform: translateY(-2px);
+.success{background:#d9f8e5;color:#075b31}
+.error{background:#ffe0e0;color:#a00000}
+.reset{
+  background:#64748b;
+  max-width:220px;
 }
-
-.btn-white {
-  background: white;
-  color: var(--green);
-  margin-left: 8px;
-}
-
-section {
-  padding: 65px 7%;
-}
-
-.section-title {
-  text-align: center;
-  margin-bottom: 35px;
-}
-
-.section-title h2 {
-  font-size: 32px;
-  color: var(--dark);
-}
-
-.section-title p {
-  color: #64766c;
-}
-
-.services {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 22px;
-}
-
-.service-card {
-  background: white;
-  border-radius: 15px;
-  padding: 28px 22px;
-  box-shadow: 0 5px 20px #00000009;
-  border: 1px solid #e5eee7;
-  transition: .3s;
-}
-
-.service-card:hover {
-  transform: translateY(-6px);
-  border-color: var(--green);
-}
-
-.service-icon {
-  font-size: 36px;
-}
-
-.service-card h3 {
-  color: var(--green);
-  margin: 10px 0;
-}
-
-.service-card p {
-  color: #65736b;
-  font-size: 14px;
-  margin-bottom: 15px;
-}
-
-.service-card button {
-  background: none;
-  border: none;
-  color: var(--green);
-  font-weight: bold;
-  cursor: pointer;
-  font-size: 15px;
-}
-
-.tools {
-  background: var(--light);
-}
-
-.tool-box {
-  max-width: 650px;
-  margin: auto;
-  background: white;
-  border-radius: 18px;
-  padding: 30px;
-  box-shadow: 0 5px 20px #0000000b;
-}
-
-.tabs {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-bottom: 25px;
-}
-
-.tabs button {
-  flex: 1;
-  padding: 12px;
-  border: 1px solid #d9e9dd;
-  background: white;
-  border-radius: 8px;
-  cursor: pointer;
-  font-weight: bold;
-}
-
-.tabs button.active {
-  background: var(--green);
-  color: white;
-}
-
-.tool-content {
-  display: none;
-}
-
-.tool-content.active {
-  display: block;
-}
-
-label {
-  display: block;
-  font-weight: bold;
-  margin: 14px 0 5px;
-}
-
-input, select {
-  width: 100%;
-  padding: 13px;
-  border: 1px solid #ccd9d0;
-  border-radius: 8px;
-  font-size: 16px;
-}
-
-input:focus, select:focus {
-  outline: 2px solid #73c895;
-}
-
-.full-btn {
-  width: 100%;
-  margin-top: 18px;
-  background: var(--green);
-  color: white;
-  padding: 13px;
-  border: none;
-  border-radius: 8px;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.result {
-  margin-top: 17px;
-  padding: 14px;
-  border-radius: 9px;
-  background: var(--light);
-  color: var(--dark);
-  display: none;
-}
-
-.notice {
-  background: #fff8df;
-  color: #765700;
-  padding: 15px;
-  border-radius: 9px;
-  margin-top: 20px;
-  font-size: 14px;
-}
-
-.about {
-  text-align: center;
-  max-width: 750px;
-  margin: auto;
-}
-
-.about p {
-  margin: 15px 0;
-  color: #5d7165;
-}
-
-footer {
-  background: #06482d;
-  color: white;
-  padding: 35px 7%;
-  text-align: center;
-}
-
-footer a {
-  color: var(--gold);
-}
-
-footer p {
-  margin: 8px;
-}
-
-.modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: #0009;
-  z-index: 20;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-}
-
-.modal.show {
-  display: flex;
-}
-
-.modal-content {
-  background: white;
-  padding: 30px;
-  border-radius: 15px;
-  max-width: 450px;
-  width: 100%;
-  position: relative;
-}
-
-.close {
-  position: absolute;
-  right: 15px;
-  top: 8px;
-  border: none;
-  background: none;
-  font-size: 28px;
-  cursor: pointer;
-}
-
-@media(max-width:600px) {
-  header {
-    justify-content: center;
-    gap: 12px;
-  }
-  nav {
-    justify-content: center;
-    gap: 13px;
-    font-size: 13px;
-  }
-  .hero {
-    padding: 65px 6%;
-  }
-  section {
-    padding: 48px 5%;
-  }
-  .btn-white {
-    margin: 10px 0 0;
-  }
+footer{
+  text-align:center;
+  padding:22px;
+  color:#64748b;
 }
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">Z<span>ZAAD</span> Services</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#services">Services</a>
-    <a href="#tools">Tools</a>
-    <a href="#about">About</a>
-  </nav>
+  <h1>ZAAD SERVICES</h1>
+  <p>Ku soo dhawoow adeegga lacagta tijaabada ah</p>
 </header>
 
-<main>
-
-<section class="hero" id="home">
-  <div class="tag">ADEEGYO FUDUD • HAL MEEL</div>
-  <h1>Ku soo dhowow<br>ZAAD Services</h1>
-  <p>
-    Baro adeegyada ZAAD, akhri tilmaamaha guud,
-    oo si fudud u hel bogga rasmiga ah ee Telesom.
-  </p>
-  <a class="btn" href="#services">Eeg adeegyada</a>
-  <a class="btn btn-white"
-     href="https://www.telesom.com/personal/zaad?lang=so"
-     target="_blank" rel="noopener">Telesom Official ↗</a>
-</section>
-
-<section id="services">
-  <div class="section-title">
-    <h2>Maxaad ka heli kartaa?</h2>
-    <p>Dooro adeeg si aad u aragto faahfaahin.</p>
-  </div>
-
-  <div class="services">
-
-    <div class="service-card">
-      <div class="service-icon">◉</div>
-      <h3>Check Balance</h3>
-      <p>Baro sida loo hubiyo hadhaaga akoonkaaga adigoo adeegsanaya hababka rasmiga ah.</p>
-      <button onclick="showService('Check Balance','Macluumaadka hubinta hadhaaga ka xaqiiji Telesom. Ha la wadaagin PIN-kaaga cidna.')">Faahfaahin dheeraad ah →</button>
-    </div>
-
-    <div class="service-card">
-      <div class="service-icon">↗</div>
-      <h3>Send Money</h3>
-      <p>Ka akhri tilmaamaha rasmiga ah ee dirista lacagta ZAAD.</p>
-      <button onclick="showService('Send Money','Raac tilmaamaha rasmiga ah ee Telesom. Hubi qofka lacagta loo dirayo ka hor intaadan xaqiijin macaamil dhab ah.')">Faahfaahin dheeraad ah →</button>
-    </div>
-
-    <div class="service-card">
-      <div class="service-icon">＋</div>
-      <h3>Top Up</h3>
-      <p>Macluumaad ku saabsan ku shubashada airtime iyo data.</p>
-      <button onclick="showService('Top Up','Ka hubi hababka rasmiga ah ee ku shubashada airtime iyo data bogga Telesom.')">Faahfaahin dheeraad ah →</button>
-    </div>
-
-    <div class="service-card">
-      <div class="service-icon">⇄</div>
-      <h3>Cash In / Cash Out</h3>
-      <p>Baro adeegyada lacag dhigashada iyo la bixista.</p>
-      <button onclick="showService('Cash In / Cash Out','Adeegyada lacag dhigashada iyo la bixista ka hel wakiillada rasmiga ah ee Telesom.')">Faahfaahin dheeraad ah →</button>
-    </div>
-
-    <div class="service-card">
-      <div class="service-icon">▦</div>
-      <h3>Other Options</h3>
-      <p>Baadh adeegyada kale sida bixinta biilasha iyo adeegyada ganacsiga.</p>
-      <button onclick="showService('Other Options','Adeegyada kale iyo faahfaahintooda ka eeg bogga rasmiga ah ee Telesom.')">Faahfaahin dheeraad ah →</button>
-    </div>
-
-    <div class="service-card">
-      <div class="service-icon">☎</div>
-      <h3>Help & Support</h3>
-      <p>U gudub bogga Telesom si aad u hesho caawimo.</p>
-      <a href="https://www.telesom.com/personal/zaad?lang=so"
-         target="_blank" rel="noopener">Booqo Telesom ↗</a>
-    </div>
-
-  </div>
-</section>
-
-<div class="modal" id="serviceModal" onclick="closeOutside(event)">
-  <div class="modal-content">
-    <button class="close" onclick="closeModal()">×</button>
-    <h2 id="modalTitle">Adeeg</h2>
-    <p id="modalText"></p>
-    <br>
-    <a class="btn"
-       href="https://www.telesom.com/personal/zaad?lang=so"
-       target="_blank" rel="noopener">Akhri xogta rasmiga ah ↗</a>
-  </div>
+<div class="demo">
+  DEMO ONLY — Lacag dhab ah lama dirayo ama lama helayo.
 </div>
 
-<section class="tools" id="tools">
-  <div class="section-title">
-    <h2>Qalab tijaabo ah</h2>
-    <p>Baro sida foomamka website-ku u shaqeeyaan.</p>
-  </div>
+<main class="container">
 
-  <div class="tool-box">
+  <section class="balance">
+    <p>Hadhaagaaga tijaabada ah</p>
+    <strong id="balance">$125.00</strong>
+    <p>USD</p>
+  </section>
 
-    <div class="tabs">
-      <button class="active" onclick="switchTab('balance',this)">Balance Demo</button>
-      <button onclick="switchTab('send',this)">Send Money Demo</button>
-      <button onclick="switchTab('topup',this)">Top Up Demo</button>
+  <section class="cards">
+
+    <div class="card">
+      <h2>Dir Lacag</h2>
+      <form id="sendForm">
+        <label for="sendPhone">Lambarka qofka</label>
+        <input id="sendPhone" type="tel"
+          placeholder="Tusaale: 0630000000" required>
+
+        <label for="sendAmount">Lacagta ($)</label>
+        <input id="sendAmount" type="number"
+          min="0.01" step="0.01"
+          placeholder="Geli lacagta" required>
+
+        <button type="submit">Dir Lacag (Demo)</button>
+      </form>
+      <div id="sendMessage" class="message"></div>
     </div>
 
-    <div class="tool-content active" id="balance">
-      <h3>Hadhaag tusaale ah</h3>
-      <p>Waa tiro tusaale ah oo aan dhab ahayn.</p>
-      <div style="font-size:32px;color:#008c45;font-weight:bold;margin:15px 0">
-        $125.00
-      </div>
-      <p>Hadhaagani ma aha lacagta akoonkaaga ZAAD.</p>
+    <div class="card receive">
+      <h2>Hel Lacag</h2>
+      <form id="receiveForm">
+        <label for="receivePhone">Lambarka soo diraha</label>
+        <input id="receivePhone" type="tel"
+          placeholder="Tusaale: 0630000000" required>
+
+        <label for="receiveAmount">Lacagta ($)</label>
+        <input id="receiveAmount" type="number"
+          min="0.01" step="0.01"
+          placeholder="Geli lacagta" required>
+
+        <button type="submit">Hel Lacag (Demo)</button>
+      </form>
+      <div id="receiveMessage" class="message"></div>
     </div>
 
-    <div class="tool-content" id="send">
-      <h3>Send Money - Demo</h3>
-      <p>Ku tijaabi xisaabinta lacag tusaale ah.</p>
-      <label>Qadarka tusaalaha ($)</label>
-      <input type="number" id="sendAmount" min="1" max="100000" placeholder="Tusaale: 10">
-      <button class="full-btn" onclick="demoTransaction('sendAmount','sendResult','dirista')">Tijaabi</button>
-      <div class="result" id="sendResult"></div>
-    </div>
+  </section>
 
-    <div class="tool-content" id="topup">
-      <h3>Top Up - Demo</h3>
-      <p>Ku tijaabi qadarka airtime-ka tusaalaha ah.</p>
-      <label>Qadarka tusaalaha ($)</label>
-      <input type="number" id="topupAmount" min="1" max="100000" placeholder="Tusaale: 5">
-      <button class="full-btn" onclick="demoTransaction('topupAmount','topupResult','top up')">Tijaabi</button>
-      <div class="result" id="topupResult"></div>
-    </div>
-
-    <div class="notice">
-      <strong>Ammaan:</strong> Foomamkani lacag ma diraan,
-      mana kaydiyaan xogtaada. Ha gelin PIN, password
-      ama xog bangi.
-    </div>
-  </div>
-</section>
-
-<section id="about">
-  <div class="section-title">
-    <h2>Ku saabsan mashruuca</h2>
-    <p>About This Project</p>
-  </div>
-
-  <div class="about">
-    <h3>ZAAD Services</h3>
-    <p>
-      ZAAD Services waa website tijaabo waxbarasho ah
-      oo lagu dhisay HTML, CSS iyo JavaScript.
-      Ujeeddadiisu waa in dadka lagu baro adeegyada
-      ZAAD iyo isticmaalka website-yada.
-    </p>
-    <p>
-      Mashruucani ma aha website rasmi ah oo Telesom leedahay.
-      Xogta adeegyada iyo shuruudaha rasmiga ah ka xaqiiji Telesom.
-    </p>
-    <a class="btn"
-       href="https://www.telesom.com/personal/zaad?lang=so"
-       target="_blank" rel="noopener">ZAAD – Telesom ↗</a>
-  </div>
-</section>
+  <section class="history">
+    <h2>Taariikhda Macaamillada</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>No.</th>
+          <th>Nooca</th>
+          <th>Lambarka</th>
+          <th>Lacagta</th>
+          <th>Taariikhda</th>
+        </tr>
+      </thead>
+      <tbody id="transactions">
+        <tr>
+          <td colspan="5">Weli macaamil ma jiro.</td>
+        </tr>
+      </tbody>
+    </table>
+    <button class="reset" id="resetButton">
+      Dib u bilow Demo
+    </button>
+  </section>
 
 </main>
 
 <footer>
-  <div class="logo" style="color:white">Z<span>ZAAD</span> Services</div>
-  <p>Adeegyo fudud • Xog iyo tilmaamo • Links rasmi ah</p>
-  <p>
-    <a href="https://www.telesom.com/personal/zaad?lang=so"
-       target="_blank" rel="noopener">Telesom Official</a>
-  </p>
-  <p>© 2026 ZAAD Services Demo.</p>
-  <p>Mashruuc waxbarasho oo aan rasmi ahayn.</p>
-  <a href="#home">Kor ugu noqo ↑</a>
+  <p>ZAAD SERVICES — Mashruuc waxbarasho</p>
+  <p>© 2026 ZAAD Services Demo</p>
 </footer>
 
 <script>
-function switchTab(id, button) {
-  document.querySelectorAll('.tool-content').forEach(item => {
-    item.classList.remove('active');
-  });
+let balance = 125;
+let transactions = [];
 
-  document.querySelectorAll('.tabs button').forEach(item => {
-    item.classList.remove('active');
-  });
+const balanceDisplay = document.getElementById("balance");
+const transactionList = document.getElementById("transactions");
 
-  document.getElementById(id).classList.add('active');
-  button.classList.add('active');
+function updateBalance(){
+  balanceDisplay.textContent =
+    "$" + balance.toFixed(2);
 }
 
-function demoTransaction(inputId, resultId, action) {
-  const input = document.getElementById(inputId);
-  const result = document.getElementById(resultId);
-  const amount = Number(input.value);
+function showMessage(id, message, type){
+  const box = document.getElementById(id);
+  box.textContent = message;
+  box.className = "message " + type;
+  box.style.display = "block";
+}
 
-  result.style.display = 'block';
+function addTransaction(type, phone, amount){
+  transactions.unshift({
+    type:type,
+    phone:phone,
+    amount:amount,
+    date:new Date().toLocaleString()
+  });
 
-  if (!Number.isFinite(amount) || amount <= 0 || amount > 100000) {
-    result.textContent = 'Fadlan geli qadar tusaale ah oo sax ah.';
+  displayTransactions();
+}
+
+function displayTransactions(){
+  transactionList.innerHTML = "";
+
+  if(transactions.length === 0){
+    transactionList.innerHTML =
+      '<tr><td colspan="5">Weli macaamil ma jiro.</td></tr>';
     return;
   }
 
-  result.textContent =
-    'Tijaabo keliya: qadarka $' +
-    amount.toFixed(2) +
-    ' ee ' + action +
-    ' waa la xisaabiyey. Lacag dhab ah lama dirin.';
+  transactions.forEach((item,index)=>{
+    const row = document.createElement("tr");
+
+    const values = [
+      index + 1,
+      item.type,
+      item.phone,
+      (item.type === "Diray" ? "-" : "+") +
+        "$" + item.amount.toFixed(2),
+      item.date
+    ];
+
+    values.forEach((value,i)=>{
+      const cell = document.createElement("td");
+      cell.textContent = value;
+
+      if(i === 3){
+        cell.className =
+          item.type === "Diray" ? "sent" : "received";
+      }
+
+      row.appendChild(cell);
+    });
+
+    transactionList.appendChild(row);
+  });
 }
 
-function showService(title, description) {
-  document.getElementById('modalTitle').textContent = title;
-  document.getElementById('modalText').textContent = description;
-  document.getElementById('serviceModal').classList.add('show');
-}
+document.getElementById("sendForm")
+.addEventListener("submit",function(event){
+  event.preventDefault();
 
-function closeModal() {
-  document.getElementById('serviceModal').classList.remove('show');
-}
+  const phone =
+    document.getElementById("sendPhone").value.trim();
 
-function closeOutside(event) {
-  if (event.target.id === 'serviceModal') {
-    closeModal();
+  const amount =
+    Number(document.getElementById("sendAmount").value);
+
+  if(!phone || phone.length < 5){
+    showMessage("sendMessage",
+      "Fadlan geli lambar sax ah.","error");
+    return;
   }
-}
+
+  if(!Number.isFinite(amount) || amount <= 0){
+    showMessage("sendMessage",
+      "Geli lacag sax ah.","error");
+    return;
+  }
+
+  if(amount > balance){
+    showMessage("sendMessage",
+      "Hadhaagaagu kuma filna.","error");
+    return;
+  }
+
+  balance -= amount;
+  updateBalance();
+  addTransaction("Diray",phone,amount);
+
+  showMessage("sendMessage",
+    "Lacagta demo-ga si guul leh ayaa loo diray!",
+    "success");
+
+  this.reset();
+});
+
+document.getElementById("receiveForm")
+.addEventListener("submit",function(event){
+  event.preventDefault();
+
+  const phone =
+    document.getElementById("receivePhone").value.trim();
+
+  const amount =
+    Number(document.getElementById("receiveAmount").value);
+
+  if(!phone || phone.length < 5){
+    showMessage("receiveMessage",
+      "Fadlan geli lambar sax ah.","error");
+    return;
+  }
+
+  if(!Number.isFinite(amount) || amount <= 0){
+    showMessage("receiveMessage",
+      "Geli lacag sax ah.","error");
+    return;
+  }
+
+  balance += amount;
+  updateBalance();
+  addTransaction("Helay",phone,amount);
+
+  showMessage("receiveMessage",
+    "Lacagta demo-ga waa laguugu daray!",
+    "success");
+
+  this.reset();
+});
+
+document.getElementById("resetButton")
+.addEventListener("click",function(){
+  balance = 125;
+  transactions = [];
+  updateBalance();
+  displayTransactions();
+
+  document.getElementById("sendMessage").style.display = "none";
+  document.getElementById("receiveMessage").style.display = "none";
+});
 </script>
 
 </body>
