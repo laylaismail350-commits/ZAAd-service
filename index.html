@@ -15,502 +15,394 @@
 
 body {
   font-family: Arial, sans-serif;
-  background: #f2f6f3;
-  color: #18352b;
-}
-
-.app {
-  max-width: 430px;
+  background: #e7ebea;
   min-height: 100vh;
-  margin: auto;
-  background: #fff;
-  padding-bottom: 85px;
-  box-shadow: 0 0 25px #0001;
-}
-
-header {
-  background: #008c50;
-  color: white;
-  padding: 25px 20px 35px;
-  border-radius: 0 0 25px 25px;
-}
-
-.top {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
+  padding: 25px 12px;
+}
+
+.container {
+  width: 100%;
+  max-width: 410px;
+  text-align: center;
+}
+
+.heading {
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #183b2d;
+  margin-bottom: 25px;
+}
+
+.phone {
+  background: #202629;
+  padding: 10px;
+  border-radius: 43px;
+  box-shadow: 0 20px 35px #0003;
+  width: 100%;
+  max-width: 410px;
+}
+
+.screen {
+  background: #f9fbfa;
+  border-radius: 34px;
+  padding: 15px 17px 22px;
+  min-height: 580px;
+}
+
+.camera {
+  width: 130px;
+  height: 20px;
+  background: #202629;
+  border-radius: 20px;
+  margin: 0 auto 18px;
 }
 
 .logo {
-  font-size: 24px;
+  font-size: 16px;
   font-weight: bold;
-  letter-spacing: 1px;
+  color: #234334;
+  margin-bottom: 14px;
 }
 
-.demo {
-  background: #ffffff30;
-  padding: 7px 12px;
-  border-radius: 20px;
-  font-size: 11px;
+.menu {
+  text-align: left;
 }
 
-.welcome {
-  margin-top: 30px;
-}
-
-.welcome p {
+.option {
+  background: #e3efeb;
+  border-left: 4px solid #34845e;
+  padding: 10px;
+  margin-bottom: 7px;
+  border-radius: 9px;
   font-size: 14px;
-  opacity: .9;
-}
-
-.welcome h2 {
-  margin-top: 8px;
-  font-size: 23px;
-}
-
-.balance {
-  background: white;
-  color: #18352b;
-  margin: -18px 16px 20px;
-  padding: 22px;
-  border-radius: 18px;
-  box-shadow: 0 5px 20px #00000012;
-  position: relative;
-}
-
-.balance small {
-  color: #718078;
-}
-
-.amount {
-  font-size: 34px;
-  font-weight: bold;
-  margin: 12px 0;
-  color: #008c50;
-}
-
-.account {
-  font-size: 12px;
-  color: #777;
-}
-
-h3 {
-  font-size: 17px;
-  margin: 23px 18px 15px;
-}
-
-.actions {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 8px;
-  padding: 0 13px;
-}
-
-.action {
-  text-align: center;
-  background: #f2f8f4;
-  padding: 15px 4px;
-  border-radius: 14px;
-  cursor: pointer;
-  border: none;
-  color: #18352b;
-}
-
-.action:hover {
-  background: #dff4e7;
-}
-
-.action span {
-  display: block;
-  font-size: 24px;
-  margin-bottom: 9px;
-}
-
-.action b {
-  font-size: 11px;
-}
-
-.section {
-  padding: 0 17px;
-}
-
-.panel {
-  background: #f7faf8;
-  border: 1px solid #edf2ee;
-  border-radius: 15px;
-  padding: 16px;
-  margin-bottom: 13px;
-}
-
-.transaction {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 13px 0;
-  border-bottom: 1px solid #e8eee9;
-  font-size: 13px;
-}
-
-.transaction:last-child {
-  border: none;
-}
-
-.transaction small {
-  color: #849087;
-  display: block;
-  margin-top: 5px;
-}
-
-.plus {
-  color: #008c50;
-  font-weight: bold;
-}
-
-.minus {
-  color: #d34c4c;
-  font-weight: bold;
-}
-
-.form {
-  display: none;
-  margin: 15px 17px;
-  padding: 20px;
-  background: #f5faf6;
-  border-radius: 16px;
-}
-
-.form h3 {
-  margin: 0 0 15px;
+  color: #263b32;
 }
 
 input {
   width: 100%;
-  padding: 14px;
-  margin: 8px 0;
-  border: 1px solid #d9e5dc;
-  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #b9c6bf;
+  border-radius: 25px;
+  margin-top: 5px;
   font-size: 14px;
-  outline-color: #008c50;
+  outline-color: #34845e;
 }
 
-.submit {
-  width: 100%;
-  padding: 14px;
-  background: #008c50;
-  color: white;
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+button {
+  width: 50%;
+  padding: 13px 8px;
   border: none;
-  border-radius: 10px;
-  font-size: 15px;
+  border-radius: 30px;
   font-weight: bold;
-  margin-top: 10px;
+  color: white;
   cursor: pointer;
+  font-size: 14px;
 }
 
 .cancel {
-  width: 100%;
-  padding: 12px;
-  border: none;
-  background: #e7eee9;
-  border-radius: 10px;
-  margin-top: 8px;
-  cursor: pointer;
+  background: #858e93;
 }
 
-.profile {
-  margin: 18px;
-  background: #f5faf6;
+.send {
+  background: #318b5d;
+}
+
+button:active {
+  opacity: .8;
+  transform: scale(.98);
+}
+
+.result {
+  display: none;
+  text-align: left;
+  background: #e6f1eb;
   padding: 20px;
   border-radius: 15px;
-  line-height: 2.2;
+  margin-top: 12px;
+  line-height: 1.8;
   font-size: 14px;
 }
 
-nav {
-  position: fixed;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
+.result h3 {
+  color: #187849;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.back {
   width: 100%;
-  max-width: 430px;
-  background: white;
-  display: flex;
-  justify-content: space-around;
-  padding: 13px 5px;
-  box-shadow: 0 -3px 15px #00000010;
+  margin-top: 15px;
+  background: #318b5d;
 }
 
-nav button {
-  border: none;
-  background: none;
-  color: #64756b;
-  font-size: 11px;
-  cursor: pointer;
-}
-
-nav span {
-  display: block;
-  font-size: 21px;
-  margin-bottom: 4px;
-}
-
-.notice {
-  background: #fff7df;
-  color: #795d13;
-  padding: 12px;
-  margin: 15px 17px;
-  border-radius: 10px;
-  font-size: 11px;
+.message {
+  font-size: 12px;
+  color: #64736b;
+  margin-top: 18px;
   line-height: 1.6;
 }
 
 footer {
-  text-align: center;
-  color: #999;
-  font-size: 11px;
-  padding: 20px;
+  margin-top: 25px;
+  font-size: 12px;
+  color: #78847e;
+}
+
+@media(max-width:380px) {
+  .screen {
+    padding: 12px;
+  }
+
+  .option {
+    font-size: 12px;
+    padding: 9px;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<div class="app">
+<div class="container">
 
-<header>
-  <div class="top">
-    <div class="logo">ZAAD SERVICES</div>
-    <div class="demo">DEMO APP</div>
-  </div>
+  <div class="heading">- ZAAD SERVICE -</div>
 
-  <div class="welcome">
-    <p>Ku soo dhowow</p>
-    <h2>ZAAD Digital Wallet 👋</h2>
-  </div>
-</header>
+  <div class="phone">
 
-<div class="balance">
-  <small>Hadhaaga akoonkaaga</small>
-  <div class="amount" id="balance">$30.00</div>
-  <div class="account">Account: DEMO-001</div>
-</div>
+    <div class="screen">
 
-<div class="notice">
-  ⚠️ DEMO: Kani waa mashruuc waxbarasho.
-  Lacag dhab ah lama diri karo, lamana heli karo.
-</div>
+      <div class="camera"></div>
 
-<h3>Adeegyada</h3>
+      <div class="logo">-- ZAAD SERVICES --</div>
 
-<div class="actions">
-  <button class="action" onclick="showForm('deposit')">
-    <span>➕</span><b>Dhigasho</b>
-  </button>
+      <div id="mainMenu">
 
-  <button class="action" onclick="showForm('withdraw')">
-    <span>💸</span><b>Bixid</b>
-  </button>
+        <div class="menu">
+          <div class="option">1. Show Balance</div>
+          <div class="option">2. Send Money</div>
+          <div class="option">3. Withdraw Cash</div>
+          <div class="option">4. Pay Bill</div>
+          <div class="option">5. Show Transactions</div>
+          <div class="option">6. E-Voucher</div>
+          <div class="option">7. Account Management</div>
+          <div class="option">8. Dahabshiil Bank</div>
+          <div class="option">9. TAAJ</div>
+          <div class="option">00. EXIT</div>
+        </div>
 
-  <button class="action" onclick="showForm('send')">
-    <span>📤</span><b>Dirid</b>
-  </button>
+        <input type="text" id="choice"
+          placeholder="Enter option">
 
-  <button class="action" onclick="showForm('receive')">
-    <span>📥</span><b>Helid</b>
-  </button>
-</div>
+        <div class="buttons">
+          <button class="cancel" onclick="cancel()">Cancel</button>
+          <button class="send" onclick="submitChoice()">Send</button>
+        </div>
 
-<div class="form" id="form">
-  <h3 id="formTitle">Adeegga</h3>
-  <form onsubmit="processTransaction(event)">
-    <input id="person" placeholder="Magaca qofka" style="display:none">
-    <input id="accountNumber" placeholder="Account DEMO-002" style="display:none">
-    <input id="money" type="number" min="1" step="0.01"
-      placeholder="Qadarka lacagta ($)" required>
+      </div>
 
-    <button class="submit" id="submitButton">Xaqiiji</button>
-    <button type="button" class="cancel" onclick="hideForm()">Jooji</button>
-  </form>
-</div>
+      <div class="result" id="result">
+        <h3 id="resultTitle">ZAAD SERVICES</h3>
+        <div id="resultText"></div>
+        <button class="back" onclick="goBack()">Back to Menu</button>
+      </div>
 
-<h3>Dhaqdhaqaaqyadii ugu dambeeyay</h3>
+      <div class="message">
+        Welcome to ZAAD Digital Services<br>
+        Educational Demo Application
+      </div>
 
-<div class="section">
-  <div class="panel" id="history">
-    <div class="transaction">
-      <div>🎁 Lacag bilow ah<small>Demo Wallet</small></div>
-      <div class="plus">+$30.00</div>
     </div>
   </div>
-</div>
 
-<h3>Akoonkayga</h3>
-
-<div class="profile">
-  👤 Magaca: ZAAD Demo User<br>
-  🏦 Account: DEMO-001<br>
-  🌐 Nooca: Educational Demo<br>
-  🟢 Status: Active Demo
-</div>
-
-<div class="section">
-  <button class="submit" onclick="resetDemo()">
-    Dib u bilow Demo-ga
-  </button>
-</div>
-
-<footer>
-  ZAAD SERVICES – Demo Wallet<br>
-  © 2026 ZAAD SERVICES
-</footer>
-
-<nav>
-  <button onclick="window.scrollTo(0,0)">
-    <span>🏠</span>Home
-  </button>
-  <button onclick="showForm('send')">
-    <span>📤</span>Dirid
-  </button>
-  <button onclick="showForm('receive')">
-    <span>📥</span>Helid
-  </button>
-  <button onclick="document.querySelector('.profile').scrollIntoView()">
-    <span>👤</span>Akoon
-  </button>
-</nav>
+  <footer>
+    ZAAD SERVICES © 2026<br>
+    DEMO APPLICATION
+  </footer>
 
 </div>
 
 <script>
 let balance = 30;
-let currentAction = "";
+let transactions = [];
 
-function updateBalance() {
-  document.getElementById("balance").textContent =
-    "$" + balance.toFixed(2);
-}
+function submitChoice() {
+  const choice = document.getElementById("choice").value.trim();
 
-function showForm(action) {
-  currentAction = action;
-
-  const form = document.getElementById("form");
-  const title = document.getElementById("formTitle");
-  const person = document.getElementById("person");
-  const account = document.getElementById("accountNumber");
-  const button = document.getElementById("submitButton");
-
-  form.style.display = "block";
-  person.style.display = "none";
-  account.style.display = "none";
-
-  const names = {
-    deposit: "➕ Lacag dhigasho",
-    withdraw: "💸 Lacag bixid",
-    send: "📤 Lacag dirid",
-    receive: "📥 Lacag helid"
+  const titles = {
+    "1": "Show Balance",
+    "2": "Send Money",
+    "3": "Withdraw Cash",
+    "4": "Pay Bill",
+    "5": "Transactions",
+    "6": "E-Voucher",
+    "7": "Account Management",
+    "8": "Dahabshiil Bank",
+    "9": "TAAJ",
+    "00": "Exit"
   };
 
-  title.textContent = names[action];
-
-  if (action === "send" || action === "receive") {
-    person.style.display = "block";
+  if (!titles[choice]) {
+    alert("Fadlan dooro number sax ah.");
+    return;
   }
 
-  if (action === "send") {
-    account.style.display = "block";
+  if (choice === "00") {
+    showResult("Goodbye", "Waad ku mahadsan tahay isticmaalka ZAAD SERVICES.");
+    return;
   }
 
-  button.textContent = "Xaqiiji Demo-ga";
+  if (choice === "1") {
+    showResult("Your Balance",
+      "Hadhaagaaga Demo waa: $" + balance.toFixed(2) +
+      "<br>Account: DEMO-001");
+  }
 
-  form.scrollIntoView({behavior:"smooth"});
+  else if (choice === "2") {
+    showResult("Send Money",
+      '<input id="receiver" placeholder="Receiver DEMO account">' +
+      '<input id="sendAmount" type="number" min="0.01" placeholder="Amount ($)">' +
+      '<button class="back" onclick="sendMoney()">Confirm Demo</button>');
+  }
+
+  else if (choice === "3") {
+    showResult("Withdraw Cash",
+      '<input id="withdrawAmount" type="number" min="0.01" placeholder="Amount ($)">' +
+      '<button class="back" onclick="withdrawMoney()">Confirm Demo</button>');
+  }
+
+  else if (choice === "4") {
+    showResult("Pay Bill",
+      '<input id="billName" placeholder="Bill name">' +
+      '<input id="billAmount" type="number" min="0.01" placeholder="Amount ($)">' +
+      '<button class="back" onclick="payBill()">Confirm Demo</button>');
+  }
+
+  else if (choice === "5") {
+    let text = transactions.length
+      ? transactions.map(t => "<p>" + t + "</p>").join("<hr>")
+      : "Wax dhaqdhaqaaq ah weli ma jiro.";
+
+    showResult("Transactions", text);
+  }
+
+  else if (choice === "6") {
+    showResult("E-Voucher",
+      "Adeegga E-Voucher waa Demo.<br>Wax lacag dhab ah ah lama bixiyo.");
+  }
+
+  else if (choice === "7") {
+    showResult("Account Management",
+      "Account: DEMO-001<br>Status: Active Demo<br>Type: Educational");
+  }
+
+  else if (choice === "8") {
+    showResult("Dahabshiil Bank",
+      "Dahabshiil Bank Service Demo.<br>Waa tijaabo waxbarasho.");
+  }
+
+  else if (choice === "9") {
+    showResult("TAAJ",
+      "TAAJ Service Demo.<br>Adeeggan lacag dhab ah ma diro.");
+  }
 }
 
-function hideForm() {
-  document.getElementById("form").style.display = "none";
+function showResult(title, text) {
+  document.getElementById("mainMenu").style.display = "none";
+  document.getElementById("result").style.display = "block";
+  document.getElementById("resultTitle").textContent = title;
+  document.getElementById("resultText").innerHTML = text;
 }
 
-function processTransaction(event) {
-  event.preventDefault();
+function goBack() {
+  document.getElementById("result").style.display = "none";
+  document.getElementById("mainMenu").style.display = "block";
+  document.getElementById("choice").value = "";
+}
 
-  const amount = Number(document.getElementById("money").value);
-  const name = document.getElementById("person").value || "Akoonkayga";
-  const account = document.getElementById("accountNumber").value;
+function cancel() {
+  document.getElementById("choice").value = "";
+}
 
+function sendMoney() {
+  const receiver = document.getElementById("receiver").value.trim();
+  const amount = Number(document.getElementById("sendAmount").value);
+
+  if (!receiver.startsWith("DEMO-") || receiver === "DEMO-001") {
+    alert("Geli account kale oo DEMO ah.");
+    return;
+  }
+
+  if (!validAmount(amount)) return;
+
+  if (amount > balance) {
+    alert("Hadhaagaagu kuma filna.");
+    return;
+  }
+
+  balance -= amount;
+  transactions.unshift("Lacag Demo ah ayaa loo diray " +
+    receiver + ": -$" + amount.toFixed(2));
+
+  showResult("Success!", "Dirista Demo-ga waa guul.<br>Hadhaaga: $" +
+    balance.toFixed(2));
+}
+
+function withdrawMoney() {
+  const amount = Number(document.getElementById("withdrawAmount").value);
+
+  if (!validAmount(amount)) return;
+
+  if (amount > balance) {
+    alert("Hadhaagaagu kuma filna.");
+    return;
+  }
+
+  balance -= amount;
+  transactions.unshift("Demo Withdrawal: -$" + amount.toFixed(2));
+
+  showResult("Success!", "Bixitaanka Demo-ga waa guul.<br>Hadhaaga: $" +
+    balance.toFixed(2));
+}
+
+function payBill() {
+  const name = document.getElementById("billName").value.trim();
+  const amount = Number(document.getElementById("billAmount").value);
+
+  if (!name) {
+    alert("Geli magaca biilka.");
+    return;
+  }
+
+  if (!validAmount(amount)) return;
+
+  if (amount > balance) {
+    alert("Hadhaagaagu kuma filna.");
+    return;
+  }
+
+  balance -= amount;
+  transactions.unshift("Bill Demo: " + name + " -$" + amount.toFixed(2));
+
+  showResult("Success!", "Biilka Demo-ga waa la xaqiijiyay.<br>Hadhaaga: $" +
+    balance.toFixed(2));
+}
+
+function validAmount(amount) {
   if (!Number.isFinite(amount) || amount <= 0) {
     alert("Geli lacag sax ah.");
-    return;
+    return false;
   }
-
-  if (currentAction === "send" && !account.startsWith("DEMO-")) {
-    alert("Isticmaal account demo ah oo ka bilaabma DEMO-.");
-    return;
-  }
-
-  if (currentAction === "send" && account === "DEMO-001") {
-    alert("Ma diri kartid lacag demo ah akoonkaaga.");
-    return;
-  }
-
-  if (currentAction === "deposit" || currentAction === "receive") {
-    balance += amount;
-  } else {
-    if (amount > balance) {
-      alert("Hadhaaga demo-ga kuma filna.");
-      return;
-    }
-    balance -= amount;
-  }
-
-  const labels = {
-    deposit: "Lacag dhigasho",
-    withdraw: "Lacag bixid",
-    send: "Lacag loo diray " + name,
-    receive: "Lacag laga helay " + name
-  };
-
-  const incoming =
-    currentAction === "deposit" || currentAction === "receive";
-
-  const transaction = document.createElement("div");
-  transaction.className = "transaction";
-
-  const description = document.createElement("div");
-  const title = document.createElement("strong");
-  title.textContent = labels[currentAction];
-
-  const date = document.createElement("small");
-  date.textContent = new Date().toLocaleString();
-
-  description.append(title, date);
-
-  const value = document.createElement("div");
-  value.className = incoming ? "plus" : "minus";
-  value.textContent =
-    (incoming ? "+" : "-") + "$" + amount.toFixed(2);
-
-  transaction.append(description, value);
-
-  document.getElementById("history").prepend(transaction);
-
-  updateBalance();
-  document.querySelector("#form form").reset();
-  hideForm();
-
-  alert("Guul! Dhaqdhaqaaqa demo-ga waa la dhammeeyay.");
-}
-
-function resetDemo() {
-  if (!confirm("Ma rabtaa inaad dib u bilowdo demo-ga?")) return;
-
-  balance = 30;
-  updateBalance();
-
-  document.getElementById("history").innerHTML = `
-    <div class="transaction">
-      <div>🎁 Lacag bilow ah<small>Demo Wallet</small></div>
-      <div class="plus">+$30.00</div>
-    </div>`;
-
-  hideForm();
+  return true;
 }
 </script>
 
