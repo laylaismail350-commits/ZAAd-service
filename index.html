@@ -7,402 +7,274 @@
 <title>ZAAD SERVICES</title>
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+ font-family:Arial,sans-serif;
+ background:#e8edf5;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ min-height:100vh;
+ padding:20px 10px;
 }
 
-body {
-  font-family: Arial, sans-serif;
-  background: #e7ebea;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 25px 12px;
+.container{width:100%;max-width:410px;text-align:center}
+.heading{font-size:23px;font-weight:bold;color:#174a9c;margin-bottom:20px;letter-spacing:2px}
+
+.phone{
+ background:#20252b;
+ padding:10px;
+ border-radius:40px;
+ box-shadow:0 15px 35px #0003;
 }
 
-.container {
-  width: 100%;
-  max-width: 410px;
-  text-align: center;
+.screen{
+ background:#fff;
+ border-radius:30px;
+ padding:15px;
+ min-height:600px;
 }
 
-.heading {
-  font-size: 23px;
-  font-weight: bold;
-  letter-spacing: 3px;
-  color: #183b2d;
-  margin-bottom: 25px;
+.camera{
+ width:110px;height:17px;
+ background:#20252b;
+ border-radius:20px;
+ margin:0 auto 17px;
 }
 
-.phone {
-  background: #202629;
-  padding: 10px;
-  border-radius: 43px;
-  box-shadow: 0 20px 35px #0003;
-  width: 100%;
-  max-width: 410px;
+.logo{font-weight:bold;color:#174a9c;margin-bottom:15px}
+
+.option{
+ background:#edf3ff;
+ border-left:4px solid #2563eb;
+ padding:11px;
+ margin-bottom:7px;
+ border-radius:8px;
+ text-align:left;
+ font-size:14px;
+ cursor:pointer;
 }
 
-.screen {
-  background: #f9fbfa;
-  border-radius: 34px;
-  padding: 15px 17px 22px;
-  min-height: 580px;
+.option:active{background:#cbdcff}
+
+input{
+ width:100%;
+ padding:13px;
+ border:1px solid #b8c9e9;
+ border-radius:10px;
+ margin-top:10px;
+ outline-color:#2563eb;
 }
 
-.camera {
-  width: 130px;
-  height: 20px;
-  background: #202629;
-  border-radius: 20px;
-  margin: 0 auto 18px;
+.buttons{display:flex;gap:10px;margin-top:12px}
+
+button{
+ width:50%;
+ padding:13px;
+ border:0;
+ border-radius:10px;
+ color:white;
+ background:#2563eb;
+ font-weight:bold;
+ cursor:pointer;
 }
 
-.logo {
-  font-size: 16px;
-  font-weight: bold;
-  color: #234334;
-  margin-bottom: 14px;
+button:active{background:#1745a5}
+
+.result{
+ display:none;
+ text-align:left;
+ background:#edf3ff;
+ padding:18px;
+ border-radius:12px;
+ margin-top:15px;
+ line-height:1.8;
+ font-size:14px;
 }
 
-.menu {
-  text-align: left;
+.result h3{
+ color:#174a9c;
+ text-align:center;
+ margin-bottom:12px;
 }
 
-.option {
-  background: #e3efeb;
-  border-left: 4px solid #34845e;
-  padding: 10px;
-  margin-bottom: 7px;
-  border-radius: 9px;
-  font-size: 14px;
-  color: #263b32;
-}
+.result button{width:100%;margin-top:12px}
 
-input {
-  width: 100%;
-  padding: 12px;
-  border: 1px solid #b9c6bf;
-  border-radius: 25px;
-  margin-top: 5px;
-  font-size: 14px;
-  outline-color: #34845e;
-}
+.message{font-size:11px;color:#64748b;margin-top:20px;line-height:1.7}
 
-.buttons {
-  display: flex;
-  gap: 10px;
-  margin-top: 12px;
-}
-
-button {
-  width: 50%;
-  padding: 13px 8px;
-  border: none;
-  border-radius: 30px;
-  font-weight: bold;
-  color: white;
-  cursor: pointer;
-  font-size: 14px;
-}
-
-.cancel {
-  background: #858e93;
-}
-
-.send {
-  background: #318b5d;
-}
-
-button:active {
-  opacity: .8;
-  transform: scale(.98);
-}
-
-.result {
-  display: none;
-  text-align: left;
-  background: #e6f1eb;
-  padding: 20px;
-  border-radius: 15px;
-  margin-top: 12px;
-  line-height: 1.8;
-  font-size: 14px;
-}
-
-.result h3 {
-  color: #187849;
-  text-align: center;
-  margin-bottom: 15px;
-}
-
-.back {
-  width: 100%;
-  margin-top: 15px;
-  background: #318b5d;
-}
-
-.message {
-  font-size: 12px;
-  color: #64736b;
-  margin-top: 18px;
-  line-height: 1.6;
-}
-
-footer {
-  margin-top: 25px;
-  font-size: 12px;
-  color: #78847e;
-}
-
-@media(max-width:380px) {
-  .screen {
-    padding: 12px;
-  }
-
-  .option {
-    font-size: 12px;
-    padding: 9px;
-  }
-}
+footer{font-size:11px;color:#64748b;margin-top:20px}
 </style>
 </head>
 
 <body>
-
 <div class="container">
 
-  <div class="heading">- ZAAD SERVICE -</div>
+<div class="heading">ZAAD SERVICE</div>
 
-  <div class="phone">
+<div class="phone">
+<div class="screen">
 
-    <div class="screen">
+<div class="camera"></div>
+<div class="logo">ZAAD DIGITAL SERVICES</div>
 
-      <div class="camera"></div>
+<div id="mainMenu">
 
-      <div class="logo">-- ZAAD SERVICES --</div>
+<div class="option" onclick="choose('1')">1. Show Balance</div>
+<div class="option" onclick="choose('2')">2. Send Money</div>
+<div class="option" onclick="choose('3')">3. Withdraw Cash</div>
+<div class="option" onclick="choose('4')">4. Pay Bill</div>
+<div class="option" onclick="choose('5')">5. Show Transactions</div>
+<div class="option" onclick="choose('6')">6. E-Voucher</div>
+<div class="option" onclick="choose('7')">7. Account Management</div>
+<div class="option" onclick="choose('8')">8. Dahabshiil Bank</div>
+<div class="option" onclick="choose('9')">9. TAAJ</div>
+<div class="option" onclick="choose('00')">00. EXIT</div>
 
-      <div id="mainMenu">
+<input id="choice" placeholder="Enter option" inputmode="numeric">
 
-        <div class="menu">
-          <div class="option">1. Show Balance</div>
-          <div class="option">2. Send Money</div>
-          <div class="option">3. Withdraw Cash</div>
-          <div class="option">4. Pay Bill</div>
-          <div class="option">5. Show Transactions</div>
-          <div class="option">6. E-Voucher</div>
-          <div class="option">7. Account Management</div>
-          <div class="option">8. Dahabshiil Bank</div>
-          <div class="option">9. TAAJ</div>
-          <div class="option">00. EXIT</div>
-        </div>
-
-        <input type="text" id="choice"
-          placeholder="Enter option">
-
-        <div class="buttons">
-          <button class="cancel" onclick="cancel()">Cancel</button>
-          <button class="send" onclick="submitChoice()">Send</button>
-        </div>
-
-      </div>
-
-      <div class="result" id="result">
-        <h3 id="resultTitle">ZAAD SERVICES</h3>
-        <div id="resultText"></div>
-        <button class="back" onclick="goBack()">Back to Menu</button>
-      </div>
-
-      <div class="message">
-        Welcome to ZAAD Digital Services<br>
-        Educational Demo Application
-      </div>
-
-    </div>
-  </div>
-
-  <footer>
-    ZAAD SERVICES © 2026<br>
-    DEMO APPLICATION
-  </footer>
+<div class="buttons">
+<button onclick="cancel()">Cancel</button>
+<button onclick="submitChoice()">Send</button>
+</div>
 
 </div>
 
+<div class="result" id="result">
+<h3 id="resultTitle">ZAAD SERVICES</h3>
+<div id="resultText"></div>
+<button onclick="goBack()">Back to Menu</button>
+</div>
+
+<div class="message">
+Welcome to ZAAD Digital Services<br>
+Educational Demo Application
+</div>
+
+</div>
+</div>
+
+<footer>ZAAD SERVICES © 2026<br>DEMO APPLICATION</footer>
+</div>
+
 <script>
-let balance = 30;
-let transactions = [];
+let balance=30;
+let transactions=[];
 
-function submitChoice() {
-  const choice = document.getElementById("choice").value.trim();
-
-  const titles = {
-    "1": "Show Balance",
-    "2": "Send Money",
-    "3": "Withdraw Cash",
-    "4": "Pay Bill",
-    "5": "Transactions",
-    "6": "E-Voucher",
-    "7": "Account Management",
-    "8": "Dahabshiil Bank",
-    "9": "TAAJ",
-    "00": "Exit"
-  };
-
-  if (!titles[choice]) {
-    alert("Fadlan dooro number sax ah.");
-    return;
-  }
-
-  if (choice === "00") {
-    showResult("Goodbye", "Waad ku mahadsan tahay isticmaalka ZAAD SERVICES.");
-    return;
-  }
-
-  if (choice === "1") {
-    showResult("Your Balance",
-      "Hadhaagaaga Demo waa: $" + balance.toFixed(2) +
-      "<br>Account: DEMO-001");
-  }
-
-  else if (choice === "2") {
-    showResult("Send Money",
-      '<input id="receiver" placeholder="Receiver DEMO account">' +
-      '<input id="sendAmount" type="number" min="0.01" placeholder="Amount ($)">' +
-      '<button class="back" onclick="sendMoney()">Confirm Demo</button>');
-  }
-
-  else if (choice === "3") {
-    showResult("Withdraw Cash",
-      '<input id="withdrawAmount" type="number" min="0.01" placeholder="Amount ($)">' +
-      '<button class="back" onclick="withdrawMoney()">Confirm Demo</button>');
-  }
-
-  else if (choice === "4") {
-    showResult("Pay Bill",
-      '<input id="billName" placeholder="Bill name">' +
-      '<input id="billAmount" type="number" min="0.01" placeholder="Amount ($)">' +
-      '<button class="back" onclick="payBill()">Confirm Demo</button>');
-  }
-
-  else if (choice === "5") {
-    let text = transactions.length
-      ? transactions.map(t => "<p>" + t + "</p>").join("<hr>")
-      : "Wax dhaqdhaqaaq ah weli ma jiro.";
-
-    showResult("Transactions", text);
-  }
-
-  else if (choice === "6") {
-    showResult("E-Voucher",
-      "Adeegga E-Voucher waa Demo.<br>Wax lacag dhab ah ah lama bixiyo.");
-  }
-
-  else if (choice === "7") {
-    showResult("Account Management",
-      "Account: DEMO-001<br>Status: Active Demo<br>Type: Educational");
-  }
-
-  else if (choice === "8") {
-    showResult("Dahabshiil Bank",
-      "Dahabshiil Bank Service Demo.<br>Waa tijaabo waxbarasho.");
-  }
-
-  else if (choice === "9") {
-    showResult("TAAJ",
-      "TAAJ Service Demo.<br>Adeeggan lacag dhab ah ma diro.");
-  }
+function choose(n){
+ document.getElementById("choice").value=n;
+ submitChoice();
 }
 
-function showResult(title, text) {
-  document.getElementById("mainMenu").style.display = "none";
-  document.getElementById("result").style.display = "block";
-  document.getElementById("resultTitle").textContent = title;
-  document.getElementById("resultText").innerHTML = text;
+function cancel(){
+ document.getElementById("choice").value="";
 }
 
-function goBack() {
-  document.getElementById("result").style.display = "none";
-  document.getElementById("mainMenu").style.display = "block";
-  document.getElementById("choice").value = "";
+function showResult(title,text){
+ document.getElementById("mainMenu").style.display="none";
+ document.getElementById("result").style.display="block";
+ document.getElementById("resultTitle").textContent=title;
+ document.getElementById("resultText").innerHTML=text;
 }
 
-function cancel() {
-  document.getElementById("choice").value = "";
+function goBack(){
+ document.getElementById("result").style.display="none";
+ document.getElementById("mainMenu").style.display="block";
+ document.getElementById("choice").value="";
 }
 
-function sendMoney() {
-  const receiver = document.getElementById("receiver").value.trim();
-  const amount = Number(document.getElementById("sendAmount").value);
+function submitChoice(){
+ let n=document.getElementById("choice").value.trim();
 
-  if (!receiver.startsWith("DEMO-") || receiver === "DEMO-001") {
-    alert("Geli account kale oo DEMO ah.");
-    return;
-  }
-
-  if (!validAmount(amount)) return;
-
-  if (amount > balance) {
-    alert("Hadhaagaagu kuma filna.");
-    return;
-  }
-
-  balance -= amount;
-  transactions.unshift("Lacag Demo ah ayaa loo diray " +
-    receiver + ": -$" + amount.toFixed(2));
-
-  showResult("Success!", "Dirista Demo-ga waa guul.<br>Hadhaaga: $" +
-    balance.toFixed(2));
+ if(n==="1"){
+ showResult("Show Balance","Hadhaaga Demo: $"+balance.toFixed(2)+"<br>Account: DEMO-001");
+ }
+ else if(n==="2"){
+ showResult("Send Money",
+ '<input id="receiver" placeholder="DEMO Account Number">'+
+ '<input id="amount" type="number" min="0.01" placeholder="Amount ($)">'+
+ '<button onclick="sendMoney()">Confirm Demo</button>');
+ }
+ else if(n==="3"){
+ showResult("Withdraw Cash",
+ '<input id="amount" type="number" min="0.01" placeholder="Amount ($)">'+
+ '<button onclick="withdrawMoney()">Confirm Demo</button>');
+ }
+ else if(n==="4"){
+ showResult("Pay Bill",
+ '<input id="bill" placeholder="Bill Name">'+
+ '<input id="amount" type="number" min="0.01" placeholder="Amount ($)">'+
+ '<button onclick="payBill()">Confirm Demo</button>');
+ }
+ else if(n==="5"){
+ showResult("Transactions",
+ transactions.length?transactions.join("<br><hr>"):"No transactions yet.");
+ }
+ else if(n==="6"){
+ showResult("E-Voucher","E-Voucher Demo Service.");
+ }
+ else if(n==="7"){
+ showResult("Account Management","Account: DEMO-001<br>Status: Active Demo");
+ }
+ else if(n==="8"){
+ showResult("Dahabshiil Bank","Dahabshiil Bank Educational Demo.");
+ }
+ else if(n==="9"){
+ showResult("TAAJ","TAAJ Educational Demo.");
+ }
+ else if(n==="00"){
+ showResult("Goodbye","Waad ku mahadsan tahay isticmaalka ZAAD.");
+ }
+ else{
+ alert("Fadlan dooro number sax ah.");
+ }
 }
 
-function withdrawMoney() {
-  const amount = Number(document.getElementById("withdrawAmount").value);
-
-  if (!validAmount(amount)) return;
-
-  if (amount > balance) {
-    alert("Hadhaagaagu kuma filna.");
-    return;
-  }
-
-  balance -= amount;
-  transactions.unshift("Demo Withdrawal: -$" + amount.toFixed(2));
-
-  showResult("Success!", "Bixitaanka Demo-ga waa guul.<br>Hadhaaga: $" +
-    balance.toFixed(2));
+function getAmount(){
+ let a=Number(document.getElementById("amount").value);
+ if(!Number.isFinite(a)||a<=0){
+ alert("Geli lacag sax ah.");
+ return null;
+ }
+ return a;
 }
 
-function payBill() {
-  const name = document.getElementById("billName").value.trim();
-  const amount = Number(document.getElementById("billAmount").value);
+function sendMoney(){
+ let receiver=document.getElementById("receiver").value.trim();
+ let a=getAmount();
+ if(a===null)return;
 
-  if (!name) {
-    alert("Geli magaca biilka.");
-    return;
-  }
+ if(!receiver.startsWith("DEMO-")||receiver==="DEMO-001"){
+ alert("Geli account kale oo DEMO ah.");
+ return;
+ }
+ if(a>balance){alert("Hadhaaga kuma filna.");return;}
 
-  if (!validAmount(amount)) return;
-
-  if (amount > balance) {
-    alert("Hadhaagaagu kuma filna.");
-    return;
-  }
-
-  balance -= amount;
-  transactions.unshift("Bill Demo: " + name + " -$" + amount.toFixed(2));
-
-  showResult("Success!", "Biilka Demo-ga waa la xaqiijiyay.<br>Hadhaaga: $" +
-    balance.toFixed(2));
+ balance-=a;
+ transactions.unshift("Sent to "+receiver+": -$"+a.toFixed(2));
+ showResult("Success","Demo transfer completed.<br>Balance: $"+balance.toFixed(2));
 }
 
-function validAmount(amount) {
-  if (!Number.isFinite(amount) || amount <= 0) {
-    alert("Geli lacag sax ah.");
-    return false;
-  }
-  return true;
+function withdrawMoney(){
+ let a=getAmount();
+ if(a===null)return;
+ if(a>balance){alert("Hadhaaga kuma filna.");return;}
+
+ balance-=a;
+ transactions.unshift("Withdrawal: -$"+a.toFixed(2));
+ showResult("Success","Demo withdrawal completed.<br>Balance: $"+balance.toFixed(2));
+}
+
+function payBill(){
+ let bill=document.getElementById("bill").value.trim();
+ let a=getAmount();
+ if(!bill){alert("Geli magaca biilka.");return;}
+ if(a===null)return;
+ if(a>balance){alert("Hadhaaga kuma filna.");return;}
+
+ balance-=a;
+ transactions.unshift("Bill "+bill+": -$"+a.toFixed(2));
+ showResult("Success","Demo bill payment completed.<br>Balance: $"+balance.toFixed(2));
 }
 </script>
 
